@@ -1,0 +1,88 @@
+<!-- signup.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sign Up - HookHomes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: linear-gradient(135deg, #2c3e50, #4a6491); height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .signup-container {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .signup-container h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        .input-group {
+            margin: 15px 0;
+            text-align: left;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4a6491;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #3a5074;
+        }
+        .link {
+            margin-top: 20px;
+            display: block;
+            color: #4a6491;
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <h2><i class="fas fa-home"></i> HookHomes</h2>
+        <form id="signupForm">
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required />
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="Email" required />
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Password" required />
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Confirm Password" required />
+            </div>
+            <button type="submit">Sign Up</button>
+        </form>
+        <a href="login.html" class="link">Already have an account? Login</a>
+    </div>
+
+    <script>
+        document.getElementById('signupForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            // For demo: redirect to homepage after signup
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>
